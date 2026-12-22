@@ -1,0 +1,10 @@
+import 'package:flutter/material.dart';
+
+class TransactionScreen extends StatelessWidget {
+  const TransactionScreen({super.key});
+  @override
+  Widget build(BuildContext context) => Scaffold(
+    appBar: AppBar(title: const Text('Transactions')),
+    body: const Center(child: Text('Transaction list — Phase 5')),
+  );
+}
