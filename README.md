@@ -31,11 +31,11 @@ Build By Yoeun Panha
 
 Contributors: 
 
-<img width="100" height="200" alt="leang" src="https://github.com/user-attachments/assets/c35a7043-10cd-48a1-bedc-0feec841d4cb" />
+<img width="150" height="200" alt="leang" src="https://github.com/user-attachments/assets/c35a7043-10cd-48a1-bedc-0feec841d4cb" />
 
 Mr. Vann Leang
 
-<img width="150" height="200" alt="monour" src="https://github.com/user-attachments/assets/c034edb8-b419-4b4c-8822-db54d1ea2062" />
+<img width="180" height="200" alt="monour" src="https://github.com/user-attachments/assets/c034edb8-b419-4b4c-8822-db54d1ea2062" />
 
 Mr. Nem Monour
 
